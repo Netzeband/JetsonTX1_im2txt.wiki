@@ -1,1 +1,25 @@
-Welcome to the JetsonTX1_im2txt wiki!
+# How to setup im2txt for Jetson TX1
+
+## Introduction
+
+This is a collection of scripts and tutorials that are useful to to setup the Jetson TX1 development board from NVIDIA the first time. Furthermore it explains how to install important frameworks like Tensorflow or OpenCV3, so the google im2txt ("show and tell") neural network can operate on Jetson.
+
+## Index
+
+* Install Jetpack on the Host PC
+* Flash the Jetson TX1
+* Basic Jetson setup
+    * Install Firefox on Jetson
+    * Setup VNC for Jetson
+    * Setup git and git-lfs for Jetson
+    * Remove Libre-Office from Jetson
+    * Setup a SSD drive as swap memory
+* Install Tensorflow on Jetson
+* Install OpenCV3 on Jetson
+* Install im2txt on Jetson
+
+## Licenses
+
+Since this is a collection of different tutorials and scripts from different sources, almost every single directory or file has it's own license. The following sources and licences are used (`<reprository-root>` is the root directory of this repository):
+
+* `<reprository-root>/post-flash-scripts/*`: [[Source|https://github.com/jetsonhacks/postFlashTX1]], [[License: MIT|https://github.com/jetsonhacks/postFlashTX1/blob/master/LICENSE]]

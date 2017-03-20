@@ -37,7 +37,7 @@
     * press "Force Recovery" button
     * press and release "Reset" button
     * wait 2 seconds
-    * release "Force Recivery" button
+    * release "Force Recovery" button
 
 * on Virtual Box setup only:
     * the device "Devices/USB/NVIDIA Corp APX" must be connected to Guest OS

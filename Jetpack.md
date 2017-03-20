@@ -33,6 +33,7 @@
 
 * press "Next >"
 
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/JetsonTX1_im2txt/Images/01_install_jetpack.png)
 ***ToDo: Image: 01_install_jetpack.png***
 
 * press "Next >"

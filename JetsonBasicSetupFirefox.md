@@ -12,7 +12,7 @@
     * press "install"
     * enter root password (default: `ubuntu` on a fresh jetson linux)
 
-***ToDo: Image: 01a_jetson_setup.png***
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/JetsonTX1_im2txt/Images/01a_jetson_setup.png)
 
 ## Nest Step
 

@@ -11,7 +11,7 @@
 
 * plug SSD into SATA slot on Jetson Board
 
-***ToDo: Image: 12_jetson_setup.jpg***
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/JetsonTX1_im2txt/Images/12_jetson_setup.jpg)
 
 * switch Jetson on
 
@@ -70,11 +70,11 @@ sudo mkfs.ext4 /dev/sda -L jetson
 
 * search for the application "disks" and open it
 
-***ToDo: Image: 13_jetson_setup.png***
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/JetsonTX1_im2txt/Images/13_jetson_setup.png)
 
 * select the SSD drive and click on the "preferences" Symbol to "Edit Mount Options..."
 
-***ToDo: Image: 14_jetson_setup.png***
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/JetsonTX1_im2txt/Images/14_jetson_setup.png)
 
 * enable the "Automatic Mount Options"
 
@@ -90,7 +90,7 @@ sudo mkfs.ext4 /dev/sda -L jetson
 
 * click "Ok"
 
-***ToDo: Image: 15_jetson_setup.png***
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/JetsonTX1_im2txt/Images/15_jetson_setup.png)
 
 * enter root password
 

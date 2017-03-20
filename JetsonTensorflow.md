@@ -32,7 +32,7 @@ cd /media/ubuntu/jetson/
 git clone https://github.com/Netzeband/JetsonTX1_im2txt.git im2txt
 ```
 
-## Pre-build tensorflow wheel
+## Pre-build tensorflow wheel (The easy way)
 
 * A pre-build tensorflow wheel can be found inside the repository
 
@@ -44,7 +44,7 @@ sudo pip install /media/ubuntu/jetson/im2txt/tensorflow-jetson/tensorflow-0.11.0
 
 * All further steps can be skipped. Simply perform the tensorflow test at the end of this page.
 
-## Preparations for compiling tensorflow
+## Preparations for compiling tensorflow (The hard way)
 
 * install Java
 

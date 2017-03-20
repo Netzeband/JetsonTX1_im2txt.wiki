@@ -88,4 +88,4 @@ dconf-editor
 
 ## Nest Step
 
-* [[Setup VNC for Jetson|JetsonBasicSetupVNC]]
+* [[Setup git and git-lfs for Jetson||JetsonBasicSetupGit]]

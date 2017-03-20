@@ -1,4 +1,4 @@
-# How to setup im2txt for Jetson TX1
+# How To Setup "Show and Tell" for Jetson TX1
 
 ## Introduction
 

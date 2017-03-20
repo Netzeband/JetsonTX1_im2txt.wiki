@@ -13,7 +13,7 @@ This is a collection of scripts and tutorials that are useful to to setup the [[
 * [[Basic Jetson setup|JetsonBasicSetup]]
     * [[Install Firefox on Jetson|JetsonBasicSetupFirefox]]
     * [[Setup VNC for Jetson|JetsonBasicSetupVNC]]
-    * [[Setup git and git-lfs for Jetson||JetsonBasicSetupGit]]
+    * [[Setup git and git-lfs for Jetson|JetsonBasicSetupGit]]
     * [[Remove Libre-Office from Jetson|JetsonBasicSetupOffice]]
     * [[Setup a SSD drive as swap memory|JetsonBasicSetupSwap]]
 * [[Install Tensorflow on Jetson|JetsonTensorflow]]

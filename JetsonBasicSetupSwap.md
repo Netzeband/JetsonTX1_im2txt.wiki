@@ -3,7 +3,7 @@
 ## Pre-requirement
 
 * A freshly flashed Jetson TX1 with L4T 24.2.1 (from jetpack 3.0)
-* The repository https://github.com/jetsonhacks/postFlashTX1 is clones at location `~/postFlashTX1` as described in [[Remove Libre-Office from Jetson|JetsonBasicSetupOffice]]
+* The repository https://github.com/jetsonhacks/postFlashTX1 is available at location `~/postFlashTX1` as described in [[Remove Libre-Office from Jetson|JetsonBasicSetupOffice]]
 
 ## Setup SSD as Swap-Memory
 

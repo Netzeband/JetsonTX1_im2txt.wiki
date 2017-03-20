@@ -13,7 +13,7 @@
 
 ![Image](https://raw.githubusercontent.com/wiki/Netzeband/JetsonTX1_im2txt/Images/12_jetson_setup.jpg)
 
-* switch Jetson on
+* switch on Jetson
 
 * find device name for SSD:
 

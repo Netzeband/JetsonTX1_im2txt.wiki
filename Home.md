@@ -32,7 +32,7 @@ Since this is a collection of different tutorials and scripts from different sou
 * `<reprository-root>/tensorflow-jetson/*`: [[Source|https://www.tensorflow.org/]], [[License: Apache 
 License|https://github.com/tensorflow/tensorflow/blob/master/LICENSE]]
 * `<reprository-root>/im2txt-app/im2txt/*`: [[Source|https://github.com/tensorflow/models/tree/master/im2txt]], [[License: Apache License|https://github.com/tensorflow/models/blob/master/LICENSE]]
-* `<reprository-root>/im2txt-app/*.py`: Source: my own, [[License: MIT|License: MIT|https://opensource.org/licenses/MIT]]
+* `<reprository-root>/im2txt-app/*.py`: Source: my own, [[License: MIT|https://opensource.org/licenses/MIT]]
 * `<reprository-root>/im2txt-model/*`: [[Source|https://github.com/tensorflow/models/issues/466#issuecomment-251756098]], License: unknown
 * `<reprository-root>/im2txt-images/*`: [[Source|http://mscoco.org/dataset/#overview]], [[License|http://mscoco.org/terms_of_use/]]
-* `<reprository-root>/run-im2txt.sh`: Source: my own, [[License: MIT|License: MIT|https://opensource.org/licenses/MIT]]
+* `<reprository-root>/run-im2txt.sh`: Source: my own, [[License: MIT|https://opensource.org/licenses/MIT]]

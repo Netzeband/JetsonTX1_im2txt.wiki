@@ -10,7 +10,7 @@
     * open "ubuntu software"
     * search for "firefox"
     * press "install"
-    * enter root password (default: `ubuntu` on a fresh jetson linux)
+    * enter root password (default: `ubuntu` on a freshly flashed jetson linux)
 
 ![Image](https://raw.githubusercontent.com/wiki/Netzeband/JetsonTX1_im2txt/Images/01a_jetson_setup.png)
 

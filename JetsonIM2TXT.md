@@ -32,7 +32,7 @@ cd /media/ubuntu/jetson/im2txt
 * Press "Caption" to take an image from the camera and find a caption
 * Press "File..." to load a image from a file
 
-***ToDo: Image: 01_jetson_im2txt.png***
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/JetsonTX1_im2txt/Images/01_jetson_im2txt.png)
 
 * Use the following shortcuts:
     * _c_ Take an image from the camera and generate caption. 

@@ -210,7 +210,6 @@ source ~/.bashrc
 ## Run test
 
 ```
-pip install cv2
 python /media/ubuntu/jetson/im2txt/opencv3/test.py
 ```
 

@@ -6,19 +6,23 @@ This is a collection of scripts and tutorials that are useful to to setup the [[
 
 ***Attention:*** This repository uses [[git-lfs|https://git-lfs.github.com/]] for large files. You need to install [[git-lfs|https://git-lfs.github.com/]] in order to download the large binary files.
 
+A screen-shot from the im2txt application at this repository:
+
+![im2txt application on jetson tx1](https://raw.githubusercontent.com/wiki/Netzeband/JetsonTX1_im2txt/Images/01_jetson_im2txt.png) 
+
 ## Index
 
-* [[Install Jetpack on the Host PC|Jetpack]]
-* [[Flash the Jetson TX1|FlashJetson]]
-* [[Basic Jetson setup|JetsonBasicSetup]]
-    * [[Install Firefox on Jetson|JetsonBasicSetupFirefox]]
-    * [[Setup VNC for Jetson|JetsonBasicSetupVNC]]
-    * [[Setup git and git-lfs for Jetson|JetsonBasicSetupGit]]
-    * [[Remove Libre-Office from Jetson|JetsonBasicSetupOffice]]
-    * [[Setup a SSD drive as swap memory|JetsonBasicSetupSwap]]
-* [[Install Tensorflow on Jetson|JetsonTensorflow]]
-* [[Install OpenCV3 on Jetson|JetsonOpenCV3]]
-* [[Install im2txt on Jetson|JetsonIM2TXT]]
+* [[Install Jetpack on the Host PC|https://github.com/Netzeband/JetsonTX1_im2txt/wiki/Jetpack]]
+* [[Flash the Jetson TX1|https://github.com/Netzeband/JetsonTX1_im2txt/wiki/FlashJetson]]
+* [[Basic Jetson setup|https://github.com/Netzeband/JetsonTX1_im2txt/wiki/JetsonBasicSetup]]
+    * [[Install Firefox on Jetson|https://github.com/Netzeband/JetsonTX1_im2txt/wiki/JetsonBasicSetupFirefox]]
+    * [[Setup VNC for Jetson|https://github.com/Netzeband/JetsonTX1_im2txt/wiki/JetsonBasicSetupVNC]]
+    * [[Setup git and git-lfs for Jetson|https://github.com/Netzeband/JetsonTX1_im2txt/wiki/JetsonBasicSetupGit]]
+    * [[Remove Libre-Office from Jetson|https://github.com/Netzeband/JetsonTX1_im2txt/wiki/JetsonBasicSetupOffice]]
+    * [[Setup a SSD drive as swap memory|https://github.com/Netzeband/JetsonTX1_im2txt/wiki/JetsonBasicSetupSwap]]
+* [[Install Tensorflow on Jetson|https://github.com/Netzeband/JetsonTX1_im2txt/wiki/JetsonTensorflow]]
+* [[Install OpenCV3 on Jetson|https://github.com/Netzeband/JetsonTX1_im2txt/wiki/JetsonOpenCV3]]
+* [[Install im2txt on Jetson|https://github.com/Netzeband/JetsonTX1_im2txt/wiki/JetsonIM2TXT]]
 
 ## Licenses
 

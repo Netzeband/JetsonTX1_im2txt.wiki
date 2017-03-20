@@ -12,7 +12,7 @@
 
 * [[Install Firefox on Jetson|JetsonBasicSetupFirefox]]
 * [[Setup VNC for Jetson|JetsonBasicSetupVNC]]
-* [[Setup git and git-lfs for Jetson||JetsonBasicSetupGit]]
+* [[Setup git and git-lfs for Jetson|JetsonBasicSetupGit]]
 * [[Remove Libre-Office from Jetson|JetsonBasicSetupOffice]]
 * [[Setup a SSD drive as swap memory|JetsonBasicSetupSwap]]
 

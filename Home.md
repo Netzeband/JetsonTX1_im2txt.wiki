@@ -8,17 +8,17 @@ This is a collection of scripts and tutorials that are useful to to setup the [[
 
 ## Index
 
-* Install Jetpack on the Host PC
-* Flash the Jetson TX1
-* Basic Jetson setup
-    * Install Firefox on Jetson
-    * Setup VNC for Jetson
-    * Setup git and git-lfs for Jetson
-    * Remove Libre-Office from Jetson
-    * Setup a SSD drive as swap memory
-* Install Tensorflow on Jetson
-* Install OpenCV3 on Jetson
-* Install im2txt on Jetson
+* [[Install Jetpack on the Host PC|Jetpack]]
+* [[Flash the Jetson TX1|FlashJetson]]
+* [[Basic Jetson setup|JetsonBasicSetup]]
+    * [[Install Firefox on Jetson|JetsonBasicSetupFirefox]]
+    * [[Setup VNC for Jetson|JetsonBasicSetupVNC]]
+    * [[Setup git and git-lfs for Jetson||JetsonBasicSetupGit]]
+    * [[Remove Libre-Office from Jetson|JetsonBasicSetupOffice]]
+    * [[Setup a SSD drive as swap memory|JetsonBasicSetupSwap]]
+* [[Install Tensorflow on Jetson|JetsonTensorflow]]
+* [[Install OpenCV3 on Jetson|JetsonOpenCV3]]
+* [[Install im2txt on Jetson|JetsonIM2TXT]]
 
 ## Licenses
 

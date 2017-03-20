@@ -20,6 +20,9 @@ This is a collection of scripts and tutorials that are useful to to setup the [[
 
 ## Licenses
 
-Since this is a collection of different tutorials and scripts from different sources, almost every single directory or file has it's own license. The following sources and licences are used (`<reprository-root>` is the root directory of this repository):
+Since this is a collection of different tutorials and scripts from different sources, almost every single directory or file has it's own license. The following sources and licences are used:
+(`<reprository-root>` is the root directory of this repository)
 
 * `<reprository-root>/post-flash-scripts/*`: [[Source|https://github.com/jetsonhacks/postFlashTX1]], [[License: MIT|https://github.com/jetsonhacks/postFlashTX1/blob/master/LICENSE]]
+* `<reprository-root>/opencv3/*`: [[Source|https://github.com/jetsonhacks/postFlashTX1]], [[License: MIT|https://github.com/jetsonhacks/postFlashTX1/blob/master/LICENSE]]
+

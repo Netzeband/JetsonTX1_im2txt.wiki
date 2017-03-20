@@ -33,38 +33,37 @@
 
 * press "Next >"
 
-![Image](https://raw.githubusercontent.com/wiki/Netzeband/JetsonTX1_im2txt/Images/01_install_jetpack.png)
-***ToDo: Image: 01_install_jetpack.png***
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/JetsonTX1_im2txt/Images/01_Install_Jetpack.png)
 
 * press "Next >"
 
-***ToDo: Image: 02_install_jetpack.png***
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/JetsonTX1_im2txt/Images/02_install_jetpack.png)
 
 * select Jetson TX1 Developer Kit (64-bit) and Ubuntu Host
 
-***ToDo: Image: 03_install_jetpack.png***
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/JetsonTX1_im2txt/Images/03_install_jetpack.png)
 
 * provide root password
 
 * select a "full" installation and the option "Automatically resolve dependency conflicts" and press "Next"
 
-***ToDo: Image: 04_install_jetpack.png***
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/JetsonTX1_im2txt/Images/04_install_jetpack.png)
 
 * accept all licenses
 
-***ToDo: Image: 05_install_jetpack.png***
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/JetsonTX1_im2txt/Images/05_install_jetpack.png)
 
 * wait until download is complete
 
 * click "Ok" on the note about the command line
 
-***ToDo: Image: 06_install_jetpack.png***
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/JetsonTX1_im2txt/Images/06_install_jetpack.png)
 
 * wait until installation is complete
 
 * press "Next >" on the installation complete window
 
-***ToDo: Image: 07_install_jetpack.png***
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/JetsonTX1_im2txt/Images/07_install_jetpack.png)
 
 ## Next Step
 

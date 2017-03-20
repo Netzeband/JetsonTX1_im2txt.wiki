@@ -8,6 +8,18 @@
 
 * Setup resolution, mouse speed and keyboard layout, if needed
 
+## Further Setup Steps
+
+* [[Install Firefox on Jetson|JetsonBasicSetupFirefox]]
+* [[Setup VNC for Jetson|JetsonBasicSetupVNC]]
+* [[Setup git and git-lfs for Jetson||JetsonBasicSetupGit]]
+* [[Remove Libre-Office from Jetson|JetsonBasicSetupOffice]]
+* [[Setup a SSD drive as swap memory|JetsonBasicSetupSwap]]
+
+## Next Step
+
+* [[Install Tensorflow|JetsonTensorflow]]
+
 * Install Firefox by doing:
     * open "ubuntu software"
     * search for "firefox"

@@ -14,21 +14,21 @@
     * Host PC (USB midi)
     * Power
 
-***ToDo: Image: 01_jetson_connections.png***
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/JetsonTX1_im2txt/Images/01_jetson_connections.png)
 
 ## Flash the Jetson 3.0
 
 * select the the option "Device accesses Internet via router/switch" and press "Next >"
 
-***ToDo: Image: 02_flash_jetson.png***
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/JetsonTX1_im2txt/Images/02_flash_jetson.png)
 
 * select "eth0" and press "Next >"
 
-***ToDo: Image: 03_flash_jetson.png***
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/JetsonTX1_im2txt/Images/03_flash_jetson.png)
 
 * press "Next >"
 
-***ToDo: Image: 04_flash_jetson.png***
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/JetsonTX1_im2txt/Images/04_flash_jetson.png)
 
 * start device in recovery mode by doing:
     * power down Jetson TX1
@@ -47,21 +47,21 @@
 * enter `lsusb` in a new terminal window
     * there must be an entry called "NVidia Corp."
 
-***ToDo: Image: 05_flash_jetson.png***
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/JetsonTX1_im2txt/Images/05_flash_jetson.png)
 
 * press Enter in "Post installation" console
 
-***ToDo: Image: 06_flash_jetson.png***
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/JetsonTX1_im2txt/Images/06_flash_jetson.png)
 
 * wait until flashing is finished (around 15 min)
 
 * press enter when flashing is finished (maybe press enter several times, if nothing happens)
 
-***ToDo: Image: 07_flash_jetson.png***
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/JetsonTX1_im2txt/Images/07_flash_jetson.png)
 
 * Press "Finish" on JetPack L4T installation window
 
-***ToDo: Image: 08_flash_jetson.png***
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/JetsonTX1_im2txt/Images/08_flash_jetson.png)
 
 * reset Jetson TX1 by pressing "reset" to start the flashed Ubuntu on it
 

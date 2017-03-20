@@ -11,7 +11,7 @@
 
 * plug SSD into SATA slot on Jetson Board
 
-![Image](https://raw.githubusercontent.com/wiki/Netzeband/JetsonTX1_im2txt/Images/12_jetson_setup.png)
+![Image](https://raw.githubusercontent.com/wiki/Netzeband/JetsonTX1_im2txt/Images/13_jetson_setup.png)
 
 * switch Jetson on
 

@@ -20,9 +20,13 @@ This is a collection of scripts and tutorials that are useful to to setup the [[
 
 ## Licenses
 
-Since this is a collection of different tutorials and scripts from different sources, almost every single directory or file has it's own license. The following sources and licences are used:
+Since this is a collection of different tutorials and scripts from different sources, almost every single directory or file has it's own license. The following sources and licenses are used:
 (`<reprository-root>` is the root directory of this repository)
 
 * `<reprository-root>/post-flash-scripts/*`: [[Source|https://github.com/jetsonhacks/postFlashTX1]], [[License: MIT|https://github.com/jetsonhacks/postFlashTX1/blob/master/LICENSE]]
-* `<reprository-root>/opencv3/*`: [[Source|https://github.com/jetsonhacks/postFlashTX1]], [[License: MIT|https://github.com/jetsonhacks/postFlashTX1/blob/master/LICENSE]]
+* `<reprository-root>/opencv3/*`: [[Source|http://docs.opencv.org/3.1.0/dd/d43/tutorial_py_video_display.html]], [[License: BSD License|http://opencv.org/license.html]]
+* `<reprository-root>/patches/`:
+    * `bazel-patch.diff`: [[Source|http://www.yuthon.com/2016/12/04/Installation-of-TensorFlow-r0-11-on-TX1/]], License: unknown
+    * `tensorflow-patch1.diff`: Source: my own, [[License: MIT|https://opensource.org/licenses/MIT]]
+    * `tensorflow-patch2.diff`: [[Source|http://www.yuthon.com/2016/12/04/Installation-of-TensorFlow-r0-11-on-TX1/]], License: unknown
 
